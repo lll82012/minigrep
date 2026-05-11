@@ -1,0 +1,9 @@
+[package]
+name = "minigrep"
+version = "0.1.0"
+edition = "2021"
+description = "A simple grep-like tool written in Rust"
+license = "MIT"
+authors = ["lll82012"]
+
+[dependencies]
